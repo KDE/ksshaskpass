@@ -32,14 +32,14 @@ msgstr "kde-china@kde.org, i@guoyunhe.me, tds00@qq.com"
 #, kde-format
 msgctxt "@option:check"
 msgid "Remember"
-msgstr ""
+msgstr "记住"
 
 #. i18n: ectx: property (text), widget (QLabel, passwordLabel)
 #: cleartextinputdialog.ui:103
 #, kde-format
 msgctxt "@label:textbox"
 msgid "Password:"
-msgstr ""
+msgstr "密码："
 
 #: main.cpp:67
 #, kde-format
