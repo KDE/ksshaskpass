@@ -42,6 +42,7 @@ Name[sv]=SSH-inloggningsinformation
 Name[tr]=SSH Kimlik Bilgileri
 Name[ug]=SSH كىملىك ئۇچۇرى
 Name[uk]=Реєстраційні дані SSH
+Name[uz]=SSH hisob maʼlumotlari
 Name[zh_CN]=SSH 身份验证信息
 Name[zh_TW]=SSH 認證資訊
 Exec=ksshaskpass
