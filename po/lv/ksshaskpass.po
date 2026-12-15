@@ -3,13 +3,14 @@
 #
 # Māris Nartišs <maris.kde@gmail.com>, 2024.
 # SPDX-FileCopyrightText: 2024-2026 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: ksshaskpass\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-26 01:06+0000\n"
-"PO-Revision-Date: 2026-11-30 15:09+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-13 10:32+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -61,7 +62,7 @@ msgid ""
 "(c) 2013 Pali Rohár"
 msgstr ""
 "(c) 2006 Hans van Leeuwen\n"
-"(c) 2008—2010 Armin Berres\n"
+"(c) 2008–2010 Armin Berres\n"
 "(c) 2013 Pali Rohár"
 
 #: main.cpp:72
@@ -69,7 +70,8 @@ msgstr ""
 msgid ""
 "Ksshaskpass allows you to interactively prompt users for a passphrase for "
 "ssh-add"
-msgstr "„Ksshaskpass“ ļauj lietotājam interaktīvi ievadīt „ssh-add“ paroli"
+msgstr ""
+"„Ksshaskpass“ ļauj interaktīvi pieprasīt lietotājiem „ssh-add“ paroles frāzi"
 
 #: main.cpp:76
 #, kde-format
@@ -110,7 +112,7 @@ msgstr "Uzvedne"
 #: main.cpp:96
 #, kde-format
 msgid "Please enter passphrase"
-msgstr "Ievadiet paroli"
+msgstr "Ievadiet paroles frāzi"
 
 #: main.cpp:177
 #, kde-format
@@ -122,7 +124,7 @@ msgstr "Pieņemt"
 #, kde-format
 msgctxt "@title:window"
 msgid "Unknown SSH Host Key"
-msgstr "Nezināma SSH resursa atslēga"
+msgstr "Nezināma SSH resursdatora atslēga"
 
 #: main.cpp:197
 #, kde-format
