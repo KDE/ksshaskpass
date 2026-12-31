@@ -138,6 +138,17 @@ void parsePrompt(PromptType promptType, const QString &prompt, QString &identifi
         return;
     }
 
+    // sudo (sudo -A): default prompt "[sudo] password for <user>: ".
+    // Use a single wallet entry ("sudo") so the password is stored
+    // and pre-filled like any other credential.
+    match = QRegularExpression(QStringLiteral("^\\[sudo\\] password for (.*): $")).match(prompt);
+    if (match.hasMatch()) {
+        identifier = QStringLiteral("sudo");
+        displayType = DisplayType::Password;
+        ignoreKeychain = false;
+        return;
+    }
+
     // google-authenticator-libpam pam_google_authenticator.c
     // Case: OTP verification code request from remote ssh server through PAM module
     match = QRegularExpression(QStringLiteral("Verification code: $")).match(prompt);
